@@ -1,0 +1,5 @@
+# Welcome to the Kidobotikz wiki!
+
+Have you ever thought when the kids excite? Running, thrilling, Flashing, working and activity stuffed things excite the kids. Present era kids always ponder, contemplate having their own robot. Give a robot to the kid, he will play for 60 minutes, show him to build and he will play forever. Numerous movies have well played, showed and anticipated the fate of the propelled robots and devices. They truly ponder and consider making the robots without anyone else's input.
+
+Now you have an idea about robotics but many are still in confusion on [how to learn robotics](http://kidobotikz.com/courses/robotics)? No worries, **KIDOBOTIKZ** is here to take away all your stresses in such manner. At **KIDOBOTIKZ**, we have a dedicated staffs and trainers to provide a different educational stage to the kid, which is having a practical methodology. We offer both online and offline classes on [robotics for kids](http://kidobotikz.com/courses/robotics) . The syllabus and the structure of the courses are divided into a few levels depending on the age of the children. Each and every course is comprised of different robotic projects.
